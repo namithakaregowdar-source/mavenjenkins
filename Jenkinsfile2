@@ -19,7 +19,7 @@ pipeline {
 
                 git branch: 'main',
                     url: 'https://github.com/namithakaregowdar-source/mavenjenkins.git',
-                    credentialsId: 'Github-Token'
+                    credentialsId: 'github-token'
 
                 echo 'Source code downloaded successfully'
             }
